@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#eef1ea;color:#3d3428;font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;padding:32px 20px}
+main{width:min(720px,100%);margin:0 auto;background:#fbfaf6;border:1px solid #e2d9c8;border-radius:20px;padding:36px;box-shadow:0 12px 40px rgba(80,64,40,.08)}
+h1{margin:0 0 8px;font-size:26px}
+h2{margin:0;font-size:16px}
+.sub{margin:0 0 22px;color:#8a7f6d;line-height:1.7}
+.picker{display:flex;gap:12px;align-items:center;margin-bottom:20px}
+.picker input[type=color]{width:56px;height:44px;border:1px solid #d8cdb4;border-radius:10px;background:#fff;padding:4px;cursor:pointer}
+.picker input[type=text]{width:110px;padding:11px 12px;border:1px solid #d8cdb4;border-radius:10px;font-size:15px;font-family:ui-monospace,Consolas,monospace}
+button{padding:11px 18px;border:1px solid #d8cdb4;border-radius:10px;background:#fff;color:#3d3428;font-weight:600;cursor:pointer}
+button:hover{background:#fdf8ef}
+.preview{border-radius:16px;padding:22px;margin-bottom:20px;transition:background .2s}
+.preview-card{border-radius:14px;padding:20px;border:1px solid;transition:all .2s}
+.preview-card p{line-height:1.7}
+.preview-card .btn-primary,.preview-card .btn-accent{border:none;color:#fff;margin-right:10px}
+.palette{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-bottom:24px}
+.swatch{border:1px solid #e2d9c8;border-radius:14px;overflow:hidden;background:#fff;cursor:pointer;text-align:left;padding:0;font-weight:400}
+.swatch:hover{border-color:#9a6b3f}
+.swatch .chip{height:56px}
+.swatch .info{padding:10px 12px}
+.swatch .name{font-weight:600;font-size:13px}
+.swatch .value{color:#8a7f6d;font-size:12px;font-family:ui-monospace,Consolas,monospace;margin-top:2px}
+.export-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.export-head button{margin-left:8px}
+pre{background:#2e2a24;color:#e8e2d4;border-radius:14px;padding:18px;overflow:auto;font-size:13px;line-height:1.7;margin:0}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#3d3428;color:#fff;padding:10px 20px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.show{opacity:1}
+@media (max-width:560px){main{padding:24px}}

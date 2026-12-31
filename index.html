@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>配色方案生成器</title>
+<meta name="description" content="输入主色生成整套浅色主题色板，导出 CSS 变量">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>配色方案生成器</h1>
+  <p class="sub">选一个主色，生成整套浅色主题色板。点任意色块复制色值，或把整套导出为 CSS 变量。</p>
+
+  <section class="picker">
+    <input id="color" type="color" value="#9a6b3f">
+    <input id="hex" type="text" value="#9a6b3f" maxlength="7" spellcheck="false">
+    <button id="random" type="button">随机主色</button>
+  </section>
+
+  <section class="preview" id="preview">
+    <div class="preview-card">
+      <h2>预览</h2>
+      <p>这是正文文字，<span class="muted">这是次要文字。</span></p>
+      <button type="button" class="btn-primary">主要按钮</button>
+      <button type="button" class="btn-accent">强调按钮</button>
+    </div>
+  </section>
+
+  <section class="palette" id="palette"></section>
+
+  <section class="export">
+    <div class="export-head">
+      <h2>CSS 变量</h2>
+      <div>
+        <button id="copyCss" type="button">复制</button>
+        <button id="downloadCss" type="button">下载 theme.css</button>
+      </div>
+    </div>
+    <pre id="cssOut"></pre>
+  </section>
+  <p class="toast" id="toast"></p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
